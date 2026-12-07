@@ -244,7 +244,7 @@ nav {
 }
 
 .project__wrapper:hover .project__wrapper--bg {
-    opacity: 0.5;
+    opacity: 0.7;
 }
 
 .project__wrapper--bg {
